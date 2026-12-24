@@ -32,7 +32,6 @@ Kafka, RabbitMQ, MongoDB, Elasticsearch, Batch and Spring Cloud sections of the 
 | `batch/` | 4.2.1 | Spring Batch 6 job with metadata in H2 (1 test) | 12 |
 | `messaging/` | 4.2.1 | Kafka producer and listener on an embedded broker, Jackson 3 JSON (1 test) | 13 |
 | `reactive/` | 4.2.1 | WebFlux, `WebClient`, `@WebFluxTest` (2 tests) | 27 |
-
 | `resourceserver/` | 4.2.1 | OAuth2 JWT resource server with scope tests (3 tests) | 15 |
 
 Chapter 26 runs the OpenRewrite recipe on a copy of `before/`; the command is in the chapter.
