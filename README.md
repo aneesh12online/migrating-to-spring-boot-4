@@ -24,3 +24,13 @@ Start the Orders service: `cd after && ./mvnw spring-boot:run`, then
 Compare the two versions with `diff -r before/src after/src`. The `after/` folder also holds extra tests and classes that illustrate Boot 4 behaviour (method security, health indicator, `RestTestClient`, spy bean); they are marked in the chapters.
 Kafka, RabbitMQ, MongoDB, Elasticsearch, Batch and Spring Cloud sections of the book are explained with listings that were
 **not** run here (they need external services); the book marks each one.
+
+## More modules
+
+| Folder | Spring Boot | What it is | Chapters |
+|---|---|---|---|
+| `batch/` | 4.2.1 | Spring Batch 6 job with metadata in H2 (1 test) | 12 |
+| `messaging/` | 4.2.1 | Kafka producer and listener on an embedded broker, Jackson 3 JSON (1 test) | 13 |
+| `reactive/` | 4.2.1 | WebFlux, `WebClient`, `@WebFluxTest` (2 tests) | 27 |
+
+Chapter 26 runs the OpenRewrite recipe on a copy of `before/`; the command is in the chapter.
