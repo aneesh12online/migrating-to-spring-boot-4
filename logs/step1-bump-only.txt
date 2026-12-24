@@ -1,0 +1,40 @@
+[ERROR] COMPILATION ERROR : 
+[ERROR] /home/claude/work/code/after/src/main/java/com/example/orders/JacksonConfig.java:[4,54] package org.springframework.boot.autoconfigure.jackson does not exist
+[ERROR] /home/claude/work/code/after/src/main/java/com/example/orders/JacksonConfig.java:[11,5] cannot find symbol
+[ERROR] /home/claude/work/code/after/src/main/java/com/example/orders/MoneyJson.java:[3,34] package com.fasterxml.jackson.core does not exist
+[ERROR] /home/claude/work/code/after/src/main/java/com/example/orders/MoneyJson.java:[4,34] package com.fasterxml.jackson.core does not exist
+[ERROR] /home/claude/work/code/after/src/main/java/com/example/orders/MoneyJson.java:[5,38] package com.fasterxml.jackson.databind does not exist
+[ERROR] /home/claude/work/code/after/src/main/java/com/example/orders/MoneyJson.java:[6,38] package com.fasterxml.jackson.databind does not exist
+[ERROR] /home/claude/work/code/after/src/main/java/com/example/orders/MoneyJson.java:[7,38] package com.fasterxml.jackson.databind does not exist
+[ERROR] /home/claude/work/code/after/src/main/java/com/example/orders/MoneyJson.java:[8,38] package com.fasterxml.jackson.databind does not exist
+[ERROR] /home/claude/work/code/after/src/main/java/com/example/orders/MoneyJson.java:[10,40] cannot find symbol
+[ERROR] /home/claude/work/code/after/src/main/java/com/example/orders/MoneyJson.java:[13,2] cannot find symbol
+[ERROR] /home/claude/work/code/after/src/main/java/com/example/orders/MoneyJson.java:[16,44] cannot find symbol
+[ERROR] /home/claude/work/code/after/src/main/java/com/example/orders/MoneyJson.java:[18,44] cannot find symbol
+[ERROR] /home/claude/work/code/after/src/main/java/com/example/orders/MoneyJson.java:[18,63] cannot find symbol
+[ERROR] /home/claude/work/code/after/src/main/java/com/example/orders/MoneyJson.java:[23,46] cannot find symbol
+[ERROR] /home/claude/work/code/after/src/main/java/com/example/orders/MoneyJson.java:[25,34] cannot find symbol
+[ERROR] /home/claude/work/code/after/src/main/java/com/example/orders/MoneyJson.java:[25,48] cannot find symbol
+[ERROR] /home/claude/work/code/after/src/main/java/com/example/orders/MoneyJson.java:[17,9] method does not override or implement a method from a supertype
+[ERROR] /home/claude/work/code/after/src/main/java/com/example/orders/MoneyJson.java:[24,9] method does not override or implement a method from a supertype
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.16.0:compile (default-compile) on project orders: Compilation failure: Compilation failure: 
+[ERROR] /home/claude/work/code/after/src/main/java/com/example/orders/JacksonConfig.java:[4,54] package org.springframework.boot.autoconfigure.jackson does not exist
+[ERROR] /home/claude/work/code/after/src/main/java/com/example/orders/JacksonConfig.java:[11,5] cannot find symbol
+[ERROR]   symbol:   class Jackson2ObjectMapperBuilderCustomizer
+[ERROR]   location: class com.example.orders.JacksonConfig
+[ERROR] /home/claude/work/code/after/src/main/java/com/example/orders/MoneyJson.java:[3,34] package com.fasterxml.jackson.core does not exist
+[ERROR] /home/claude/work/code/after/src/main/java/com/example/orders/MoneyJson.java:[4,34] package com.fasterxml.jackson.core does not exist
+[ERROR] /home/claude/work/code/after/src/main/java/com/example/orders/MoneyJson.java:[5,38] package com.fasterxml.jackson.databind does not exist
+[ERROR] /home/claude/work/code/after/src/main/java/com/example/orders/MoneyJson.java:[6,38] package com.fasterxml.jackson.databind does not exist
+[ERROR] /home/claude/work/code/after/src/main/java/com/example/orders/MoneyJson.java:[7,38] package com.fasterxml.jackson.databind does not exist
+[ERROR] /home/claude/work/code/after/src/main/java/com/example/orders/MoneyJson.java:[8,38] package com.fasterxml.jackson.databind does not exist
+[ERROR] /home/claude/work/code/after/src/main/java/com/example/orders/MoneyJson.java:[10,40] cannot find symbol
+[ERROR]   symbol:   class JsonComponent
+[ERROR]   location: package org.springframework.boot.jackson
+[ERROR] /home/claude/work/code/after/src/main/java/com/example/orders/MoneyJson.java:[13,2] cannot find symbol
+[ERROR]   symbol: class JsonComponent
+[ERROR] /home/claude/work/code/after/src/main/java/com/example/orders/MoneyJson.java:[16,44] cannot find symbol
+[ERROR]   symbol:   class JsonSerializer
+[ERROR]   location: class com.example.orders.MoneyJson
+[ERROR] /home/claude/work/code/after/src/main/java/com/example/orders/MoneyJson.java:[18,44] cannot find symbol
+[ERROR]   symbol:   class JsonGenerator

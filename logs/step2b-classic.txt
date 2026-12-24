@@ -1,0 +1,16 @@
+[ERROR] /home/claude/work/code/after2/src/test/java/com/example/orders/OrderControllerTest.java:[13,63] package org.springframework.boot.test.autoconfigure.web.servlet does not exist
+[ERROR] /home/claude/work/code/after2/src/test/java/com/example/orders/OrderControllerTest.java:[14,50] package org.springframework.boot.test.mock.mockito does not exist
+[ERROR] /home/claude/work/code/after2/src/test/java/com/example/orders/OrderControllerTest.java:[19,2] cannot find symbol
+[ERROR] /home/claude/work/code/after2/src/test/java/com/example/orders/OrderRepositoryTest.java:[8,59] package org.springframework.boot.test.autoconfigure.orm.jpa does not exist
+[ERROR] /home/claude/work/code/after2/src/test/java/com/example/orders/OrderRepositoryTest.java:[10,2] cannot find symbol
+[ERROR] /home/claude/work/code/after2/src/test/java/com/example/orders/OrdersIntegrationTest.java:[8,48] package org.springframework.boot.test.web.client does not exist
+[ERROR] /home/claude/work/code/after2/src/test/java/com/example/orders/OrdersIntegrationTest.java:[15,16] cannot find symbol
+[ERROR] /home/claude/work/code/after2/src/test/java/com/example/orders/OrderControllerTest.java:[24,6] cannot find symbol
+[ERROR] /home/claude/work/code/after2/src/test/java/com/example/orders/OrderControllerTest.java:[13,63] package org.springframework.boot.test.autoconfigure.web.servlet does not exist
+[ERROR] /home/claude/work/code/after2/src/test/java/com/example/orders/OrderControllerTest.java:[14,50] package org.springframework.boot.test.mock.mockito does not exist
+[ERROR] /home/claude/work/code/after2/src/test/java/com/example/orders/OrderControllerTest.java:[19,2] cannot find symbol
+[ERROR] /home/claude/work/code/after2/src/test/java/com/example/orders/OrderRepositoryTest.java:[8,59] package org.springframework.boot.test.autoconfigure.orm.jpa does not exist
+[ERROR] /home/claude/work/code/after2/src/test/java/com/example/orders/OrderRepositoryTest.java:[10,2] cannot find symbol
+[ERROR] /home/claude/work/code/after2/src/test/java/com/example/orders/OrdersIntegrationTest.java:[8,48] package org.springframework.boot.test.web.client does not exist
+[ERROR] /home/claude/work/code/after2/src/test/java/com/example/orders/OrdersIntegrationTest.java:[15,16] cannot find symbol
+[ERROR] /home/claude/work/code/after2/src/test/java/com/example/orders/OrderControllerTest.java:[24,6] cannot find symbol

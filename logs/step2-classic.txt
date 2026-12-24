@@ -1,0 +1,8 @@
+[ERROR] /home/claude/work/code/after2/src/main/java/com/example/orders/JacksonConfig.java:[4,54] package org.springframework.boot.autoconfigure.jackson does not exist
+[ERROR] /home/claude/work/code/after2/src/main/java/com/example/orders/JacksonConfig.java:[11,5] cannot find symbol
+[ERROR] /home/claude/work/code/after2/src/main/java/com/example/orders/MoneyJson.java:[10,40] cannot find symbol
+[ERROR] /home/claude/work/code/after2/src/main/java/com/example/orders/MoneyJson.java:[13,2] cannot find symbol
+[ERROR] /home/claude/work/code/after2/src/main/java/com/example/orders/JacksonConfig.java:[4,54] package org.springframework.boot.autoconfigure.jackson does not exist
+[ERROR] /home/claude/work/code/after2/src/main/java/com/example/orders/JacksonConfig.java:[11,5] cannot find symbol
+[ERROR] /home/claude/work/code/after2/src/main/java/com/example/orders/MoneyJson.java:[10,40] cannot find symbol
+[ERROR] /home/claude/work/code/after2/src/main/java/com/example/orders/MoneyJson.java:[13,2] cannot find symbol

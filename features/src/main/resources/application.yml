@@ -1,0 +1,10 @@
+spring:
+  mvc:
+    apiversion:
+      use:
+        header: X-API-Version
+      supported: "1,2"
+      default: "1"
+  threads:
+    virtual:
+      enabled: true
